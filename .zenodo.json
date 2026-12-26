@@ -1,0 +1,26 @@
+{
+  "title": "An Exact Certificate for 3-Edge-Choosability of a 16-Vertex Cubic Graph",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>We prove that a particular cubic graph on 16 vertices has list chromatic index three. Its eight 1-factorizations split evenly between the two signs, so the signed count vanishes. We apply a coefficient constraint of Dvořák to the three colours listed on a single edge. The constraint leaves 1,858 possible supports for each colour. For 1,856 supports, a matching and a nonzero integer coefficient certify a proper colouring. The remaining two supports are the endpoint stars. A separate coefficient calculation rules out both ways a star could occur twice.</p><p>The author directed the research project. OpenAI ChatGPT and Codex provided substantial assistance with graph identification, the certificate argument, the two implementations, testing and manuscript preparation. Both programs use the same mathematical argument. The proof has not undergone independent peer review or formal verification.</p><p>Code and certificate at https://github.com/Univeroc/cubic16-edge-choosability</p>",
+  "creators": [
+    {
+      "name": "陈冯鹏宇",
+      "affiliation": "Beijing Forestry University"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "list edge colouring",
+    "cubic graphs",
+    "Combinatorial Nullstellensatz",
+    "computer-assisted proof"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25488594",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
